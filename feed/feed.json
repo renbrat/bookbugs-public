@@ -23,6 +23,26 @@
     "used": false
    }
   },
+  "phase_3_year_old": {
+   "main_book": {
+    "book_id": "anton-und-seine-freunde",
+    "title": "Anton und seine Freunde",
+    "isbn": "9783446239180",
+    "description": "(Beschreibung folgt)",
+    "price_display": "17,00 EUR",
+    "image_url": "https://raw.githubusercontent.com/renbrat/bookbugs-public/main/covers/3_year_old_main_book.jpg?v=202701",
+    "used": false
+   },
+   "alternative": {
+    "book_id": "die-super-duper-pinguin-rutsche",
+    "title": "Die Super Duper Pinguin Rutsche",
+    "isbn": "9783522460071",
+    "description": "(Beschreibung folgt)",
+    "price_display": "15,00 EUR",
+    "image_url": "https://raw.githubusercontent.com/renbrat/bookbugs-public/main/covers/3_year_old_alternative.jpg?v=202701",
+    "used": false
+   }
+  },
   "phase_4_year_old": {
    "main_book": {
     "book_id": "willi-wuenscht-sich-was",
